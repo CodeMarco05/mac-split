@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A4D55"/>
+      <stop offset="1" stop-color="#2A2C31"/>
+    </linearGradient>
+    <linearGradient id="hi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9CCD3"/>
+      <stop offset="1" stop-color="#9EA2AB"/>
+    </linearGradient>
+  </defs>
+  <!-- macOS icon shape: 824x824 rounded square with 100px margin -->
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <!-- 2x2 grid of tiles; the left column is merged into one tall, highlighted tile -->
+  <rect x="204" y="204" width="296" height="616" rx="48" fill="url(#hi)"/>
+  <rect x="524" y="204" width="296" height="296" rx="48" fill="#FFFFFF" fill-opacity="0.16"/>
+  <rect x="524" y="524" width="296" height="296" rx="48" fill="#FFFFFF" fill-opacity="0.16"/>
+</svg>
